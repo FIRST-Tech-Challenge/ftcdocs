@@ -94,8 +94,7 @@ specifically defined:
    breaking changes or to provide a technology preview for new features in the
    upcoming season.
 
-Software SDK updates are announced via the `FIRST Tech Challenge Blog <https://community.firstinspires.org/topic/ftc>`__ and  
-`Team Email Blasts <https://www.firstinspires.org/resources/library/ftc/team-email-blast-archive>`__ .
+Software SDK updates are announced via the `Team Email Blasts <https://www.firstinspires.org/resources/library/ftc/team-email-blast-archive>`__ .
 
 
 SDK Release Notes
