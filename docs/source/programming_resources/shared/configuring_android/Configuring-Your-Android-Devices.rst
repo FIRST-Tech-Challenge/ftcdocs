@@ -280,10 +280,10 @@ The REV Robotics Control Hub should come with the Robot Controller app
 pre-installed. Once you have successfully installed the Driver
 Station on an Android phone, you will want to establish a secure
 wireless connection between the Control Hub and the driver station. This
-connection will allow your driver station device to select op modes on
+connection will allow your driver station device to select OpModes on
 your Robot Controller and send :term:`gamepad <Gamepad>` input to these programs.
-Likewise, it will allow your op modes running on your Robot Controller
-to send :term:`telemetry <Telemetry>` data to your driver station phone where it can be
+Likewise, it will allow your OpModes running on your Robot Controller
+to send :term:`telemetry <Telemetry>` data to your DRIVER STATION phone where it can be
 displayed for your drivers. The process to connect the two devices is
 known as "pairing."
 
@@ -375,8 +375,8 @@ Two Android Smartphone Pairing
 Once you have successfully installed the apps onto your Android
 phones, you will want to establish a secure wireless connection between
 the two devices. This connection will allow your driver station device to
-select op modes on your Robot Controller phone and send gamepad input to
-these programs. Likewise, it will allow your op modes running on your
+select OpModes on your Robot Controller phone and send gamepad input to
+these programs. Likewise, it will allow your OpModes running on your
 Robot Controller phone to send telemetry data to your driver station
 device where it can be displayed for your drivers. The process to connect
 the two phones is known as pairing.
