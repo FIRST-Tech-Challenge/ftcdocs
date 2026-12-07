@@ -31,7 +31,8 @@ and :doc:`gracious_professionalism/gp` to see why.
    persona_pages/veteran_teams/veteran_teams
    persona_pages/coach_admin/coach_admin
    persona_pages/mentor_tech/mentor_tech
-   
+   persona_pages/volunteer/volunteer
+
 .. toctree::
    :caption: Game and Season-Specific Resources
    :maxdepth: 1
@@ -113,6 +114,13 @@ and :doc:`gracious_professionalism/gp` to see why.
    team_resources/team_resources
 
 .. toctree::
+   :caption: Volunteer Docs
+   :maxdepth: 1
+   :hidden:
+
+   volunteer_docs/technical_director/index
+
+.. toctree::
    :caption: FTC Docs
    :maxdepth: 1
    :hidden:
@@ -133,6 +141,8 @@ and :doc:`gracious_professionalism/gp` to see why.
 - :doc:`Coach <persona_pages/coach_admin/coach_admin>` Coaches looking for help or Team Administrative Resources can look here.
 
 - :doc:`Mentor <persona_pages/mentor_tech/mentor_tech>` Technical Mentors looking for Technical Resources should look here first!
+
+- :doc:`Volunteer <persona_pages/volunteer/volunteer>` Event Volunteers looking for resources to plan and run events can look here.
 
 The main menu contains links to the top level content. The following are quick links organized by topic.
 
