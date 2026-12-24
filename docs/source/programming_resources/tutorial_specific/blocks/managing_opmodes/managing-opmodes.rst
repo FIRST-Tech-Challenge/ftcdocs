@@ -36,7 +36,7 @@ SmartPhone) for use by a robot. Only the *SAVE* operation will actually
 save the OpMode to a **.blk** file onto the device. Therefore, it's imperative
 that Blocks programmers *SAVE* their work often, and especially once they have
 completed their work. The mechanism by which you can *SAVE* an OpMode is via
-the "**Save Op Mode**" button within the editing window of the software.
+the "**Save OpMode**" button within the editing window of the software.
 
 .. figure:: images/blocks_save.jpg
    :align: center
@@ -79,7 +79,7 @@ Blocks file (**.blk**). In order to save a copy of the program to your local com
 (for safe storage or for sharing) you need to *download* the program. Downloading the
 program *does* issue a Save action on the current program, but this should not be
 relied upon - programmers should always save their program before downloading.
-Downloading an OpMode is performed via the "**Download Op Mode**" button within the Editing
+Downloading an OpMode is performed via the "**Download OpMode**" button within the Editing
 Interface.
 
 .. figure:: images/blocks_download.jpg
@@ -89,7 +89,7 @@ Interface.
 
    Downloading a Blocks program
 
-Pressing the "Download Op Mode" button makes the file available to the web
+Pressing the "Download OpMode" button makes the file available to the web
 browser, so the web browser will manage the file in its usual way (e.g. with
 Chrome the file is saved into the computer's "Downloads" folder).
 
@@ -109,10 +109,10 @@ OpModes.
    Blocks Management Interface
 
 OpModes can be downloaded through this interface. Initially, the "**Download
-Selected Op Modes**" button on this interface is grayed out. One or more OpModes
+Selected OpModes**" button on this interface is grayed out. One or more OpModes
 can be selected in this interface, and then they can all be downloaded at once.
 In the example below, the "Mecanum Drive" OpMode is selected and then downloaded
-via the "**Download Selected Op Modes**" button.
+via the "**Download Selected OpModes**" button.
 
 .. figure:: images/blocks_manage_download.png
    :align: center
@@ -128,9 +128,9 @@ If you have a previously downloaded Blocks file, or you receive a Blocks file
 from another source (like sample Blocks from REV, for example) you will want 
 to *upload* the Blocks file (**.blk**) to the device (REV Control Hub or 
 Android Smartphone). Within the Blocks Management interface, there is a button
-on the top menu marked, "**Upload Op Mode**". 
+on the top menu marked, "**Upload OpMode**". 
 
-Once you press "**Upload Op Mode**" a pop-up window will appear to allow you to 
+Once you press "**Upload OpMode**" a pop-up window will appear to allow you to 
 choose the file you want to upload. Click the "**Choose File**" button to open a file
 browser for your local computer to select the **.blk** Blocks file to upload.
 Once uploaded, the Blocks program will open within the Blocks interface.

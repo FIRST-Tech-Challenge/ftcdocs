@@ -155,7 +155,7 @@ block of red text appears and look for a line resembling:
 
 .. code-block:: text
 
-   com.qualcomm.ftcRobotcontroller.opmodes.YourOpmodeName.loop(YourOpmodeName.java:XX)
+   com.qualcomm.ftcRobotcontroller.opmodes.YourOpModeName.loop(YourOpModeName.java:XX)
 
 The ``XX`` is the line number where the null error occurred, and is a good
 starting point for addressing the issue. For example, if this line is

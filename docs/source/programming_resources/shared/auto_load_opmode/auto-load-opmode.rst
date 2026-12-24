@@ -92,11 +92,11 @@ dropdown in the Blocks program editor.
    You can preselect a teleop OpMode using the Blocks editor.
 
 Note that there is an option in the Settings menu of the Driver
-Station app called “Op Mode Auto Queue”. If this option is enabled, then
+Station app called “OpMode Auto Queue”. If this option is enabled, then
 the Driver Station will automatically load an autonomous OpMode’s
 preselected teleop OpMode as designated by the ``preselectTeleOp``
 parameter. If this option is disabled, then the Driver Station will not
-automatically load the preselected teleop OpMode. If the “Op Mode Auto
+automatically load the preselected teleop OpMode. If the “OpMode Auto
 Queue” option is disabled, a team can still select a teleop OpMode by
 using the preselect button on the main Driver Station activity.
 

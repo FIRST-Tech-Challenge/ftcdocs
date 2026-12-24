@@ -16,7 +16,7 @@ public class SampleMyBlocks_v01 extends BlocksOpModeCompanion {
 
         Servo myServo = hardwareMap.get(Servo.class, servoName);
 
-        // count up to 'cycles' AND while opMode was not stopped
+        // count up to 'cycles' AND while OpMode was not stopped
         for (int i = 0; i < cycles && linearOpMode.opModeIsActive(); i++)  {
         
             myServo.setPosition(0.5);              // move servo clockwise

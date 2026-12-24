@@ -345,7 +345,6 @@ in place.
       See :doc:`/programming_resources/onbot_java/OnBot-Java-Tutorial`.
 
    OpMode
-   Op Mode
    Operational Mode
       A program that defines part of a robot's behavior, written by the team and
       run on the :term:`Robot Controller`. OpModes are selected and started from
