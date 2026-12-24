@@ -31,7 +31,7 @@ has a tutorial on how to save data from your app onto an Android device
    /**
     * Created by tom on 9/26/17.
     * This assumes that you are using a REV Robotics Control Hub or REV Robotics Expansion Hub
-    * as your DC motor controller.  This op mode uses the extended/enhanced
+    * as your DC motor controller.  This OpMode uses the extended/enhanced
     * PID-related functions of the DcMotorEx class.
     */
 
@@ -95,7 +95,7 @@ methods of the DcMotorControllerEx class:
    /**
     * Created by tom on 9/26/17.
     * This assumes that you are using a REV Robotics Control Hub or REV Robotics Expansion Hub
-    * as your DC motor controller. This op mode uses the extended/enhanced
+    * as your DC motor controller. This OpMode uses the extended/enhanced
     * PID-related functions of the DcMotorControllerEx class.
     */
 

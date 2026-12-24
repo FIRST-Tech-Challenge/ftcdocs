@@ -49,7 +49,7 @@ public class SampleMyBlocks_v02 extends BlocksOpModeCompanion {
                 }   
     
         // Wiggle the servo using specified duration and cycles,
-        // and while the opMode was not stopped.
+        // and while the OpMode was not stopped.
         for (int i = 0; i < cycles && linearOpMode.opModeIsActive(); i++)  {
 
             telemetry.addData("Servo current cycle", i+1);

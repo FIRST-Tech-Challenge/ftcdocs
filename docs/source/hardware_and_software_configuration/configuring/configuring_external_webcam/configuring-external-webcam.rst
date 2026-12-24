@@ -194,7 +194,7 @@ This avoid the ESD issue with devices on the USB 2.0 port.
    Therefore, you should probably use a powered USB hub for the C920.
 
 Another use case for a USB hub is if you have a `Limelight 3A <https://limelightvision.io/products/limelight-3a>`_ camera. 
-This device has its own processor on board and one drawback of this is that the camera always draws power, even when an opMode is not running.
+This device has its own processor on board and one drawback of this is that the camera always draws power, even when an OpMode is not running.
 By adding a powered USB hub the Limelight will not drain your robot's :term:`battery <Battery>`.
 
 One suitable powered USB hub is the Acer ODK350 5-IN-1 USB 3.0 Hub. 

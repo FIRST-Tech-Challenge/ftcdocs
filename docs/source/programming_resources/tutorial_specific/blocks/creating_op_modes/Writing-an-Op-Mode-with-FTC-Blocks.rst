@@ -127,7 +127,7 @@ navigate to the main Blocks Programming screen.
 
 |
 
-4. Press the "Create New Op Mode" button which should be visible      
+4. Press the "Create New OpMode" button which should be visible      
 towards the upper left hand corner of the browser window.             
 
 .. image:: images/WritingFirstOpModeStep4ControlHub.jpg
@@ -474,7 +474,7 @@ Note it will take an estimated 1 minute to complete this task.
 Saving Your OpMode Instructions
 --------------------------------
 
-1. Press the "Save Op Mode" button to save the OpMode to the Robot   
+1. Press the "Save OpMode" button to save the OpMode to the Robot   
 Controller. If your save was successful, you should see the words     
 "Save completed successfully" to the right of the buttons.            
 
