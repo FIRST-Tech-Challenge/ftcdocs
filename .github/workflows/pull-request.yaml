@@ -166,6 +166,10 @@ jobs:
           fi
 
       - name: link-check
+        # Sphinx retries a rate-limited (HTTP 429) link for as long as the site
+        # keeps asking it to wait, which has held this step up for hours. If
+        # this times out, look for "-rate limited-" in the log to find the site.
+        timeout-minutes: 10
         run: |
           nix develop -c make -C docs/ linkcheckdiff SPHINXOPTS="--keep-going"
 

@@ -42,6 +42,9 @@ autobuild:
 --generate-booklets:
 	BOOKLETS_BUILD="true" $(SPHINXBUILD) -M latexpdf $(SOURCEDIR) $(BUILDDIR) $(SPHINXOPTS) $(O)
 
+# Phony so that make does not also run the catch-all rule below, which would
+# pass "booklets" to Sphinx as a builder name.
+.PHONY: booklets
 booklets: --generate-booklets --move-booklets
 
 ftc-live-html:
