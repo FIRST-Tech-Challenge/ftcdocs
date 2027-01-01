@@ -43,7 +43,7 @@ one clear reference for battery care.
 Quick start: the essentials
 ---------------------------
 
-If you read only one page, read this one. The later sections explain the
+If you read only one section, read this one. The later sections explain the
 reasoning behind these claims.
 
 - **They're all the same.** All FTC legal batteries are effectively the same,
@@ -366,6 +366,60 @@ arrangement of the same 10 cells in a soft plastic sleeve.
      - 124 × 43 × 47.8 mm
      - goBILDA only (XT30)
 
+.. grid:: 1 2 2 3
+   :gutter: 2
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      Slim/Flat 12V Battery
+
+      ^^^
+
+      .. figure:: images/flatpack_battery.jpg
+         :align: center
+         :alt: REV Robotics flat pack battery with fuse
+         :width: 80 %
+
+      +++
+
+      REV Robotics (REV-31-1302)
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      Square 12V Battery
+
+      ^^^
+
+      .. figure:: images/rectangular_battery.jpg
+         :align: center
+         :alt: Studica 12V Square battery with fuse
+         :width: 80 %
+
+      +++
+
+      Studica (SKU: 70025)
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      Nested 12V Battery
+
+      ^^^
+
+      .. figure:: images/nested_battery.jpg
+         :align: center
+         :alt: goBILDA Nested 12V Battery with fuse
+         :width: 80 %
+
+      +++
+
+      goBILDA (SKU: 3100-0012-0020)
+
 Mounting
 ^^^^^^^^
 
@@ -475,6 +529,60 @@ MAX battery. The only legal battery sold with PowerPoles already fitted is the
 genuine Anderson parts. Fakes are plentiful, less reliable, and convincing
 enough to fool legitimate vendors at times. See `how to spot fake PowerPoles
 <https://universityofstuff.com/amateur-radio/power/how-to-spot-fake-anderson-powerpoles/>`__.
+
+.. grid:: 1 2 2 3
+   :gutter: 2
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      XT30 Connector
+
+      ^^^
+
+      .. figure:: images/xt30.jpg
+         :align: center
+         :alt: XT30 male and female connectors with red/black wires
+         :width: 80 %
+
+      +++
+
+      XT30 M/F 
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      Anderson PowerPole
+
+      ^^^
+
+      .. figure:: images/powerpole.jpg
+         :align: center
+         :alt: PowerPole contacts and housings, and assembled units
+         :width: 80 %
+
+      +++
+
+      PowerPole (Components)
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      Tamiya Connector
+
+      ^^^
+
+      .. figure:: images/tamiya.jpg
+         :align: center
+         :alt: Tamiya male and female, with red and black wires
+         :width: 80 %
+
+      +++
+
+      Tamiya M/F
 
 .. _battery guide charging:
 
@@ -849,6 +957,26 @@ how soon it blows depends on how far over its rating the current is.
      - Far above
      - Blows almost instantly
 
+.. grid:: 1 1 1 1
+   :gutter: 2
+
+   .. grid-item-card::
+      :class-header: sd-bg-dark font-weight-bold sd-text-white
+      :class-body: sd-text-left body
+
+      20A ATM Fuse
+
+      ^^^
+
+      .. figure:: images/20a_atm_fuse.jpg
+         :align: center
+         :alt: 20A ATM mini blade fuse
+         :width: 50 %
+
+      +++
+
+      Littelfuse 20A ATM
+   
 Two things make a fuse blow sooner than expected:
 
 - **Wear.** Damage from each overload adds up. A fuse weakened over a season
