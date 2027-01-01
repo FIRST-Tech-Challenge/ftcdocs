@@ -1,10 +1,10 @@
 .. meta::
-   :title: FTC Battery Guide and Whitepaper
+   :title: FTC NiMH Battery Guide and Whitepaper
    :description: A beginner-friendly guide to the 12V NiMH batteries used in FIRST Tech Challenge, covering battery basics, connectors, charging, charge cycling, internal resistance, storage, fuses, and vendor recommendations.
    :keywords: FTC Docs, FIRST Tech Challenge, FTC, battery, NiMH, charging, charger, charge cycling, internal resistance, voltage sag, fuse, XT30, Tamiya, Anderson Powerpole, battery storage
 
-FTC Battery Guide and Whitepaper
-================================
+FTC NiMH Battery Guide and Whitepaper
+=====================================
 
 .. contents:: What's inside
    :local:
