@@ -95,6 +95,7 @@ and :doc:`gracious_professionalism/gp` to see why.
    Managing ESD Effects <hardware_and_software_configuration/configuring/managing_esd/managing-esd>
    Robot Wiring Guide <robot_building/wiring_guide/wiring-guide>
    Robot Best Practices <robot_building/best_practices/robot-best-practices>
+   Battery Guide <robot_building/battery_guide/battery-guide>
 
 .. toctree::
    :caption: Manufacturing

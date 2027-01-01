@@ -13,10 +13,13 @@ is included in the blast with the rest of the content here.
 Battery Charging
 ----------------
 
-There are :ref:`three robot main batteries
+Several :ref:`robot main batteries
 <control_hard_compon/rc_components/power_distr/power-distr:robot main battery>`
-that are legal to use in *FIRST* Tech Challenge, and they are all
-3000mAh NiMH :term:`batteries <Battery>` with an attached 20A :term:`fuse <Fuse>`. However, the manufacturers
+are legal to use in *FIRST* Tech Challenge, and they are all
+3000mAh NiMH :term:`batteries <Battery>` with an attached 20A :term:`fuse <Fuse>`. See the
+:term:`Competition Manual` for the current list, and the :ref:`Battery Guide
+<battery guide vendor recommendations>` for each vendor's charging
+recommendations. The manufacturers
 of the batteries have different battery chargers and different recommended
 charging settings for the batteries. When charging the `TETRIX MAX 12-Volt
 battery
@@ -24,7 +27,7 @@ battery
 on the battery the manufacturer recommends charging at the 0.9A charge rate
 (the lowest setting on most selectable battery chargers) using the `Global
 NiMH battery pack charger
-<https://www.gobilda.com/battery-charger-nicad-nimh-12-1/>`__.  The `Matrix
+<https://www.pitsco.com/products/global-nimh-battery-pack-charger>`__.  The `Matrix
 12-Volt battery
 <https://www.gobilda.com/matrix-12v-3000mah-nimh-battery/>`__ with the same
 form factor is recommended to be charged with the `goBILDA 12V battery

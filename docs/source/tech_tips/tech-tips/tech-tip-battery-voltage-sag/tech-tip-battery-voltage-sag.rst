@@ -86,16 +86,17 @@ Battery temperature is also an important consideration. When a battery is
 being charged, it will likely become warm and even slightly hot to the touch
 - this is expected and natural due to the process of recharging a battery.
 NiMH batteries deliver their best performance at moderate temperatures.
-When a battery is hot from charging, its internal resistance increases
-(covered in the next section) which can lead to reduced power output.
-Allowing the battery to cool down before use helps to ensure optimal
-performance. This process of allowing the battery to cool down before use can
-also prolong the life of the battery. This advice should also be tempered with
+A warm battery temporarily has slightly lower internal resistance (covered in
+the next section), which can make it seem more energetic, while a cold battery
+has higher internal resistance and sags more. However, heat also wears a
+battery out faster, and that wear permanently raises its internal resistance.
+Allowing the battery to cool down before use helps to prolong the life of the
+battery. This advice should also be tempered with
 the knowledge that most modern NiMH batteries are generally designed to handle
 some degree of heat; if you need to use the battery immediately after
 charging, it's usually safe to do so as long as the battery is not excessively
-hot to the touch. However, understand that it may not provide the maximum
-level of power output as it would have if it had cooled first.
+hot to the touch. However, understand that regularly using a battery while it
+is still hot can shorten its life.
 
 .. _batteryvoltagesag3:
 
@@ -135,11 +136,12 @@ replacement.
 
 What can teams do to slow the increase in a battery's IR? Naturally the
 battery's IR will change as the battery ages, increasing due to chemical
-changes and wear and tear. The temperature of the battery can also have a
-negative effect on IR, higher temperatures cause higher resistance (so keep
-your batteries cool!). It's also important to note that the state of charge
-of a battery can change the IR, battery IR should always be measured fully
-charged. But the most important ways to keep your battery healthy are to
+changes and wear and tear. Heat speeds up that wear, so keep your batteries
+cool! Temperature also changes IR temporarily: a warm battery reads slightly
+lower and a cold battery reads higher, so let the battery reach room
+temperature before measuring its IR. It's also important to note that the state
+of charge of a battery can change the IR, battery IR should always be measured
+fully charged. But the most important ways to keep your battery healthy are to
 avoid deep discharges (avoid letting your batteries drain below 10V
 steady-state, definitely never below 9V!), use a high-quality charger that
 prevents batteries from overcharging, follow the battery manufacturer's

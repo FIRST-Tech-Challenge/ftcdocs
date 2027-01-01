@@ -419,6 +419,10 @@ linkcheck_allowed_redirects = {
 # instead of a 429. Since the per-domain headers no longer help, they've
 # been removed from linkcheck_request_headers; www.dell.com's equivalent
 # example links are already ignored below for the same reason.
+# store.ctr-electronics.com, www.harfington.com, www.helidirect.com,
+# rcdrone.top, and limelightvision.io (confirmed 12/2026) intermittently 429
+# linkcheck's requests from CI -- one PR run backed off 91 times across these
+# five sites, while a later run was not rate limited at all.
 
 linkcheck_ignore = [
    r'https://my.firstinspires.org/Dashboard/',
@@ -451,6 +455,11 @@ linkcheck_ignore = [
    r'https://www\.ptc\.com/',
    r'https://medium\.com/',
    r'https://www\.hp\.com/',
+   r'https://store\.ctr-electronics\.com/',
+   r'https://www\.harfington\.com/',
+   r'https://www\.helidirect\.com/',
+   r'https://rcdrone\.top/',
+   r'https://limelightvision\.io/',
 ]
 
 latex_documents = [
