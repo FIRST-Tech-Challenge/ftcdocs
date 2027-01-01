@@ -423,6 +423,9 @@ linkcheck_allowed_redirects = {
 # rcdrone.top, and limelightvision.io (confirmed 12/2026) intermittently 429
 # linkcheck's requests from CI -- one PR run backed off 91 times across these
 # five sites, while a later run was not rate limited at all.
+# www.bioliteenergy.com (confirmed 1/2027) does the same: one PR run spent over
+# an hour retrying this single link. linkcheck_rate_limit_timeout does not cap
+# these waits, because Sphinx ignores it when a 429 includes a Retry-After.
 
 linkcheck_ignore = [
    r'https://my.firstinspires.org/Dashboard/',
@@ -460,6 +463,7 @@ linkcheck_ignore = [
    r'https://www\.helidirect\.com/',
    r'https://rcdrone\.top/',
    r'https://limelightvision\.io/',
+   r'https://www\.bioliteenergy\.com/',
 ]
 
 latex_documents = [
