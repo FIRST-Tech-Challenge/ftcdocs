@@ -760,7 +760,7 @@ There are two ways to discharge:
 When to do it
 ^^^^^^^^^^^^^
 
-Every cycle uses up part of the battery's life. Expect a total of 200 to 250
+Every cycle uses up part of the battery's life. Expect a total of 200 to 300
 charge cycles in FTC, compared with 300 to 400 in other uses. So cycle a
 battery only when there is a reason:
 
