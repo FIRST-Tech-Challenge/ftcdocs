@@ -131,7 +131,7 @@ briefly read above 1.6V while charging.
    * - 13.5V to 14V
      - 1.35V to 1.40V
      - A fully charged battery at rest, on average. Honestly anything above
-       13.1V is a fully charged battery.
+       13V is a fully charged battery.
    * - 12.0V to 12.5V
      - 1.20V to 1.25V
      - The target for :ref:`storage <battery guide storage>`.
